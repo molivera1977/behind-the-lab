@@ -9,6 +9,10 @@
    "First L." (Mr. Olivera 10/22) until the teacher switches on full names — the switch is off again on every visit.
    This site only READS the sheet; it never writes to it.
 ═══════════════════════════════════════════════════════ */
+// A refresh opens at the top of the page (Mr. O 12/10, a picture of a refreshed page cut off at the top: "when i
+// refresh, why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise
+// puts a refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 (function () {
 'use strict';
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbzv8CWv1yyi8NeH04now9UxVL4IZm5yMqqsEGMcgGdrcAOWVB-aSp5siTvSSJXIUpzFMA/exec';
